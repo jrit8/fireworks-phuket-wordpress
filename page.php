@@ -26,6 +26,7 @@
     </div>
 </section>
 <?php endif; ?>
+<?php if ( 'proposals' === $kind ) { get_template_part( 'template-parts/proposal-faq' ); } ?>
 <?php if ( 'contact' === $kind ) { get_template_part( 'template-parts/quote-form' ); } else { get_template_part( 'template-parts/home', 'contact' ); } ?>
 <?php else : ?><article class="container page-content"><h1><?php the_title(); ?></h1><?php the_content(); wp_link_pages(); ?></article><?php endif; ?>
 <?php endwhile; get_footer(); ?>

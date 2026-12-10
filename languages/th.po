@@ -934,3 +934,36 @@ msgstr "แพ็กเกจเผยความในใจราคา ฿37
 
 msgid "Yes. The Intimate Reveal includes “Marry Me” fire lettering. Ask us about illuminated letters, sparklers or fireworks for a tailored proposal. We confirm available effects for your location before booking."
 msgstr "ได้ แพ็กเกจเผยความในใจรวมข้อความไฟ “Marry Me” หากต้องการจัดแบบเฉพาะ คุณสามารถสอบถามเรื่องตัวอักษรเรืองแสง พลุเย็น หรือพลุได้ เราจะยืนยันเอฟเฟกต์ที่จัดได้สำหรับสถานที่ของคุณก่อนจอง"
+
+msgid "Phuket Beach Proposal Packages & Fire Shows"
+msgstr "แพ็กเกจขอแต่งงานริมชายหาดภูเก็ตและโชว์ระบำไฟ"
+
+msgid "Planning a beach proposal in Phuket"
+msgstr "วางแผนขอแต่งงานริมชายหาดในภูเก็ต"
+
+msgid "How much does a beach proposal in Phuket cost?"
+msgstr "ขอแต่งงานริมชายหาดภูเก็ตมีค่าใช้จ่ายเท่าไร?"
+
+msgid "The Intimate Reveal is %s for about 10 minutes, including the fire show, the “Marry Me” reveal and a secluded beach area permit. For The Sparkling Yes and The Grand Proposal, the prices shown are fireworks guides. The setup and extras are quoted separately."
+msgstr "แพ็กเกจเผยความในใจราคา %s ใช้เวลาประมาณ 10 นาที รวมโชว์ระบำไฟ การเปิดตัวข้อความ “Marry Me” และใบอนุญาตใช้พื้นที่ชายหาดอันเงียบสงบ ราคาที่แสดงสำหรับอีกสองแพ็กเกจเป็นราคาอ้างอิงสำหรับพลุ ส่วนการจัดฉากและบริการเสริมจะเสนอราคาแยก"
+
+msgid "Can I propose at a resort or on a beach?"
+msgstr "ขอแต่งงานที่รีสอร์ตหรือบนชายหาดได้ไหม?"
+
+msgid "Tell us the beach, resort or area you have in mind. We’ll check the location and the effects it can accommodate before confirming your booking. If you haven’t picked a spot, share where you’re staying so we can discuss suitable locations."
+msgstr "แจ้งชายหาด รีสอร์ต หรือย่านที่คุณสนใจ เราจะตรวจสอบสถานที่และเอฟเฟกต์ที่ใช้ได้ก่อนยืนยันการจอง หากยังไม่ได้เลือกจุดจัดงาน แจ้งย่านที่คุณพักเพื่อให้เราช่วยหารือเรื่องสถานที่ที่เหมาะสม"
+
+msgid "Can I add photography, flowers or fireworks?"
+msgstr "เพิ่มช่างภาพ ดอกไม้ หรือพลุได้ไหม?"
+
+msgid "Ask about photography, flowers and a fireworks finale when you enquire. We’ll confirm availability and quote any additions separately so you can compare the total for your date and venue."
+msgstr "สอบถามเรื่องช่างภาพ ดอกไม้ หรือพลุปิดท้ายได้ตอนส่งคำขอ เราจะตรวจสอบความพร้อมและเสนอราคาบริการเสริมแยก เพื่อให้คุณเปรียบเทียบราคารวมตามวันและสถานที่ได้"
+
+msgid "What should I include in my proposal enquiry?"
+msgstr "ควรระบุอะไรในคำขอจัดงานขอแต่งงาน?"
+
+msgid "Share your preferred date, location or hotel, budget and the package you’re considering. If it’s a surprise, tell us your preferred way to contact you and any timing details we should know."
+msgstr "ระบุวันที่ต้องการ สถานที่หรือโรงแรม งบประมาณ และแพ็กเกจที่สนใจ หากเป็นเซอร์ไพรส์ โปรดแจ้งช่องทางติดต่อที่สะดวกและรายละเอียดเรื่องเวลาที่เราควรรู้"
+
+msgid "See proposal video →"
+msgstr "ชมวิดีโอตัวอย่าง →"

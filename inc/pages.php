@@ -8,6 +8,12 @@ function fp_page_kind() { return sanitize_key( get_post_meta( get_queried_object
 add_filter( 'pre_get_document_title', function ( $title ) {
     return is_front_page() ? __( 'Fireworks & Fire Dance Shows in Phuket | Fireworks Phuket', 'fireworks-phuket' ) : $title;
 } );
+add_filter( 'document_title_parts', function ( $parts ) {
+    if ( fp_is_page( 'proposals' ) ) {
+        $parts['title'] = __( 'Phuket Beach Proposal Packages & Fire Shows', 'fireworks-phuket' );
+    }
+    return $parts;
+} );
 add_filter( 'sgo_exclude_urls_from_cache', function ( $urls ) {
     $urls[] = '/contact*';
     // Translated contact pages (e.g. /ru/contact-ru/) must stay dynamic too.
