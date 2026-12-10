@@ -880,3 +880,57 @@ msgstr "Каждая площадка уникальна. Мы подтверж�
 
 msgid "Your app username or ID"
 msgstr "Ваше имя пользователя или ID в приложении"
+
+msgid "A private beach proposal in Phuket with a live fire show and a coordinated “Marry Me” reveal."
+msgstr "Предложение руки и сердца на уединённом пляже Пхукета с живым огненным шоу и эффектным появлением надписи «Marry Me»."
+
+msgid "About 10 minutes total"
+msgstr "Около 10 минут всего"
+
+msgid "What’s included"
+msgstr "Что входит в пакет"
+
+msgid "3–4-minute fire show"
+msgstr "Огненное шоу на 3–4 минуты"
+
+msgid "Copyrighted drop-down “Marry Me” fire lettering display"
+msgstr "Показ опускающейся огненной надписи «Marry Me», защищённый авторским правом"
+
+msgid "Sparkling fire effects in the background"
+msgstr "Искрящиеся огненные эффекты на заднем плане"
+
+msgid "Fire heart on the sand"
+msgstr "Огненное сердце на песке"
+
+msgid "Two pyrotechnic fountains"
+msgstr "Два пиротехнических фонтана"
+
+msgid "Portable speaker"
+msgstr "Портативная колонка"
+
+msgid "Secluded beach area permit"
+msgstr "Разрешение на использование уединённого участка пляжа"
+
+msgid "Check availability →"
+msgstr "Узнать, свободна ли дата →"
+
+msgid "Watch a beach proposal in Phuket"
+msgstr "Посмотрите, как проходит предложение на пляже Пхукета"
+
+msgid "Video example of a Marry Me fire show beach proposal in Phuket"
+msgstr "Видео с огненным шоу и надписью Marry Me во время предложения на пляже Пхукета"
+
+msgid "Watch on YouTube ↗"
+msgstr "Смотреть на YouTube ↗"
+
+msgid "Book a secluded beach reveal or explore proposal ideas with a larger fireworks finale."
+msgstr "Выберите предложение на уединённом пляже или вариант с более масштабным фейерверком в финале."
+
+msgid "Beach location and date are confirmed before booking. Concept images are illustrative. The fireworks guide prices cover the display only. Permissions, venue charges and special logistics for those displays are quoted separately."
+msgstr "Место на пляже и дату подтверждаем до бронирования. Изображения приведены для примера. Ориентировочные цены на фейерверки относятся только к показу. Разрешения, сборы площадки и особые условия для таких показов рассчитываются отдельно."
+
+msgid "The Intimate Reveal includes a live fire show, “Marry Me” fire lettering and a secluded beach area permit for ฿37,000. For The Sparkling Yes and The Grand Proposal, fireworks are priced separately from the proposal setup and extras."
+msgstr "В пакет «Камерный сюрприз» за ฿37 000 входят огненное шоу, огненная надпись «Marry Me» и разрешение на использование уединённого участка пляжа. В остальных двух пакетах фейерверк, оформление и дополнения рассчитываются отдельно."
+
+msgid "Yes. The Intimate Reveal includes “Marry Me” fire lettering. Ask us about illuminated letters, sparklers or fireworks for a tailored proposal. We confirm available effects for your location before booking."
+msgstr "Да. В пакет «Камерный сюрприз» входит огненная надпись «Marry Me». Для индивидуального предложения можно обсудить светящиеся буквы, бенгальские огни или фейерверк. Мы подтвердим доступные эффекты для вашей площадки до бронирования."

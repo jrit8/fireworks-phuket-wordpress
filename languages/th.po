@@ -880,3 +880,57 @@ msgstr "แต่ละสถานที่มีเงื่อนไขต่
 
 msgid "Your app username or ID"
 msgstr "ชื่อผู้ใช้หรือ ID ในแอปของคุณ"
+
+msgid "A private beach proposal in Phuket with a live fire show and a coordinated “Marry Me” reveal."
+msgstr "ขอแต่งงานแบบส่วนตัวบนชายหาดอันเงียบสงบในภูเก็ต พร้อมโชว์ระบำไฟสดและจังหวะเปิดตัวข้อความ “Marry Me”"
+
+msgid "About 10 minutes total"
+msgstr "ระยะเวลารวมประมาณ 10 นาที"
+
+msgid "What’s included"
+msgstr "สิ่งที่รวมในแพ็กเกจ"
+
+msgid "3–4-minute fire show"
+msgstr "โชว์ระบำไฟ 3–4 นาที"
+
+msgid "Copyrighted drop-down “Marry Me” fire lettering display"
+msgstr "การแสดงข้อความไฟ “Marry Me” แบบเลื่อนลงที่มีลิขสิทธิ์"
+
+msgid "Sparkling fire effects in the background"
+msgstr "เอฟเฟกต์ประกายไฟด้านหลัง"
+
+msgid "Fire heart on the sand"
+msgstr "หัวใจไฟบนผืนทราย"
+
+msgid "Two pyrotechnic fountains"
+msgstr "พลุน้ำพุ 2 ชุด"
+
+msgid "Portable speaker"
+msgstr "ลำโพงพกพา"
+
+msgid "Secluded beach area permit"
+msgstr "ใบอนุญาตใช้พื้นที่ชายหาดอันเงียบสงบ"
+
+msgid "Check availability →"
+msgstr "ตรวจสอบวันว่าง →"
+
+msgid "Watch a beach proposal in Phuket"
+msgstr "ชมตัวอย่างการขอแต่งงานริมชายหาดในภูเก็ต"
+
+msgid "Video example of a Marry Me fire show beach proposal in Phuket"
+msgstr "วิดีโอตัวอย่างโชว์ระบำไฟและข้อความ Marry Me สำหรับการขอแต่งงานริมชายหาดในภูเก็ต"
+
+msgid "Watch on YouTube ↗"
+msgstr "รับชมบน YouTube ↗"
+
+msgid "Book a secluded beach reveal or explore proposal ideas with a larger fireworks finale."
+msgstr "จองแพ็กเกจขอแต่งงานบนชายหาดอันเงียบสงบ หรือเลือกไอเดียขอแต่งงานพร้อมพลุปิดท้ายชุดใหญ่"
+
+msgid "Beach location and date are confirmed before booking. Concept images are illustrative. The fireworks guide prices cover the display only. Permissions, venue charges and special logistics for those displays are quoted separately."
+msgstr "ยืนยันจุดจัดงานบนชายหาดและวันจัดงานก่อนจอง ภาพคอนเซปต์ใช้เพื่อประกอบการอธิบาย ราคาแนะนำสำหรับพลุครอบคลุมเฉพาะการแสดง ส่วนค่าอนุญาต ค่าสถานที่ และการจัดการพิเศษสำหรับการแสดงเหล่านั้นจะเสนอราคาแยก"
+
+msgid "The Intimate Reveal includes a live fire show, “Marry Me” fire lettering and a secluded beach area permit for ฿37,000. For The Sparkling Yes and The Grand Proposal, fireworks are priced separately from the proposal setup and extras."
+msgstr "แพ็กเกจเผยความในใจราคา ฿37,000 รวมโชว์ระบำไฟสด ข้อความไฟ “Marry Me” และใบอนุญาตใช้พื้นที่ชายหาดอันเงียบสงบ สำหรับอีกสองแพ็กเกจ ราคาพลุจะแยกจากการจัดฉากขอแต่งงานและบริการเสริม"
+
+msgid "Yes. The Intimate Reveal includes “Marry Me” fire lettering. Ask us about illuminated letters, sparklers or fireworks for a tailored proposal. We confirm available effects for your location before booking."
+msgstr "ได้ แพ็กเกจเผยความในใจรวมข้อความไฟ “Marry Me” หากต้องการจัดแบบเฉพาะ คุณสามารถสอบถามเรื่องตัวอักษรเรืองแสง พลุเย็น หรือพลุได้ เราจะยืนยันเอฟเฟกต์ที่จัดได้สำหรับสถานที่ของคุณก่อนจอง"

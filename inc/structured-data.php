@@ -30,6 +30,15 @@ add_action( 'wp_head', function () {
         $areas = isset( $locations[$slug] ) ? array( $locations[$slug] ) : array( 'Phuket', 'Khao Lak', 'Krabi' );
         $service = array( '@type' => 'Service', '@id' => $url . '#service', 'url' => $url, 'name' => get_the_title( $id ), 'description' => $page['description'], 'serviceType' => $services[$kind] ?? 'Event fireworks display planning', 'provider' => array( '@id' => $root . '#organization' ), 'mainEntityOfPage' => array( '@id' => $url . '#webpage' ), 'areaServed' => array_map( function ( $area ) { return array( '@type' => 'Place', 'name' => $area ); }, $areas ) );
         $page['mainEntity'] = array( '@id' => $url . '#service' );
+        if ( 'proposals' === $kind ) {
+            $service['offers'] = array(
+                '@type' => 'Offer',
+                'name' => __( 'The Intimate Reveal', 'fireworks-phuket' ),
+                'price' => FP_INTIMATE_REVEAL_PRICE,
+                'priceCurrency' => 'THB',
+                'url' => $url . '#the-intimate-reveal',
+            );
+        }
         $graph[] = $service;
     }
     if ( 'contact' === $kind ) { $page['about'] = array( '@id' => $root . '#organization' ); }

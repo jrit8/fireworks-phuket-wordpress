@@ -880,3 +880,57 @@ msgstr "每个场地各不相同。我们会先核查活动的实际条件和场
 
 msgid "Your app username or ID"
 msgstr "您的应用用户名或账号 ID"
+
+msgid "A private beach proposal in Phuket with a live fire show and a coordinated “Marry Me” reveal."
+msgstr "在普吉岛僻静的海滩上私密求婚，欣赏现场火舞表演，并迎来“Marry Me”火焰字亮相。"
+
+msgid "About 10 minutes total"
+msgstr "全程约 10 分钟"
+
+msgid "What’s included"
+msgstr "套餐包含"
+
+msgid "3–4-minute fire show"
+msgstr "3–4 分钟火舞表演"
+
+msgid "Copyrighted drop-down “Marry Me” fire lettering display"
+msgstr "受版权保护的下落式“Marry Me”火焰字展示"
+
+msgid "Sparkling fire effects in the background"
+msgstr "背景火花特效"
+
+msgid "Fire heart on the sand"
+msgstr "沙滩上的火焰爱心"
+
+msgid "Two pyrotechnic fountains"
+msgstr "两个喷泉烟花"
+
+msgid "Portable speaker"
+msgstr "便携式音箱"
+
+msgid "Secluded beach area permit"
+msgstr "僻静海滩区域使用许可"
+
+msgid "Check availability →"
+msgstr "查询可预订日期 →"
+
+msgid "Watch a beach proposal in Phuket"
+msgstr "观看普吉岛海滩求婚示例"
+
+msgid "Video example of a Marry Me fire show beach proposal in Phuket"
+msgstr "普吉岛海滩求婚“Marry Me”火舞表演视频示例"
+
+msgid "Watch on YouTube ↗"
+msgstr "在 YouTube 上观看 ↗"
+
+msgid "Book a secluded beach reveal or explore proposal ideas with a larger fireworks finale."
+msgstr "预订僻静海滩求婚，或探索以大型烟花收尾的求婚方案。"
+
+msgid "Beach location and date are confirmed before booking. Concept images are illustrative. The fireworks guide prices cover the display only. Permissions, venue charges and special logistics for those displays are quoted separately."
+msgstr "预订前确认海滩地点和日期。概念图仅供参考。烟花参考价仅包含烟花表演，相关许可、场地费和特殊安排另行报价。"
+
+msgid "The Intimate Reveal includes a live fire show, “Marry Me” fire lettering and a secluded beach area permit for ฿37,000. For The Sparkling Yes and The Grand Proposal, fireworks are priced separately from the proposal setup and extras."
+msgstr "温馨揭晓套餐售价 ฿37,000，包含现场火舞、“Marry Me”火焰字和僻静海滩区域使用许可。另两款套餐的烟花、求婚布置和附加项目分别报价。"
+
+msgid "Yes. The Intimate Reveal includes “Marry Me” fire lettering. Ask us about illuminated letters, sparklers or fireworks for a tailored proposal. We confirm available effects for your location before booking."
+msgstr "可以。温馨揭晓套餐包含“Marry Me”火焰字。定制求婚可咨询发光字、仙女棒或烟花。预订前我们会确认您选定地点可用的效果。"
