@@ -967,3 +967,12 @@ msgstr "Укажите желаемую дату, место или отель, 
 
 msgid "See proposal video →"
 msgstr "Смотреть видео предложения →"
+
+msgid "Kamala Beach vow renewal"
+msgstr "Обновление свадебных клятв на пляже Камала"
+
+msgid "A couple stands between two columns of flame during their vow renewal on Kamala Beach, Phuket"
+msgstr "Пара стоит между двумя столбами пламени во время обновления свадебных клятв на пляже Камала, Пхукет"
+
+msgid "A live fire show on the sand during a vow renewal in Phuket."
+msgstr "Огненное шоу на песке во время обновления свадебных клятв на Пхукете."

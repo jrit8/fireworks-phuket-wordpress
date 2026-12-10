@@ -5,6 +5,9 @@ return array(
     'language' => 'zh_CN',
     'plural-forms' => 'nplurals=1; plural=0;',
     'messages' => array(
+        'Kamala Beach vow renewal' => '卡马拉海滩重温婚誓',
+        'A couple stands between two columns of flame during their vow renewal on Kamala Beach, Phuket' => '一对伴侣在普吉岛卡马拉海滩重温婚誓，站在两道火焰之间',
+        'A live fire show on the sand during a vow renewal in Phuket.' => '一场在普吉岛海滩重温婚誓仪式上演出的现场火舞。',
         'Phuket Beach Proposal Packages & Fire Shows' => '普吉岛海滩求婚套餐与火舞表演',
         'Planning a beach proposal in Phuket' => '如何策划普吉岛海滩求婚',
         'How much does a beach proposal in Phuket cost?' => '在普吉岛海滩求婚需要多少钱？',

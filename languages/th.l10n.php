@@ -5,6 +5,9 @@ return array(
     'language' => 'th',
     'plural-forms' => 'nplurals=1; plural=0;',
     'messages' => array(
+        'Kamala Beach vow renewal' => 'พิธีต่อคำสาบานบนหาดกมลา',
+        'A couple stands between two columns of flame during their vow renewal on Kamala Beach, Phuket' => 'คู่รักยืนระหว่างเปลวไฟสองฝั่งในพิธีต่อคำสาบานบนหาดกมลา ภูเก็ต',
+        'A live fire show on the sand during a vow renewal in Phuket.' => 'โชว์ระบำไฟสดบนผืนทรายในพิธีต่อคำสาบานที่ภูเก็ต',
         'Phuket Beach Proposal Packages & Fire Shows' => 'แพ็กเกจขอแต่งงานริมชายหาดภูเก็ตและโชว์ระบำไฟ',
         'Planning a beach proposal in Phuket' => 'วางแผนขอแต่งงานริมชายหาดในภูเก็ต',
         'How much does a beach proposal in Phuket cost?' => 'ขอแต่งงานริมชายหาดภูเก็ตมีค่าใช้จ่ายเท่าไร?',

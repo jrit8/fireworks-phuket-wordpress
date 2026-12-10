@@ -87,3 +87,34 @@
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+.kamala-fire-photo {
+    display: grid;
+    grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 5vw, 64px);
+    margin: 0 0 36px;
+    padding: clamp(18px, 3vw, 36px);
+    background: var(--panel);
+    border: 1px solid var(--border);
+}
+.kamala-fire-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.kamala-fire-photo h3 {
+    margin-bottom: 12px;
+}
+.kamala-fire-photo p {
+    margin: 0;
+}
+@media (max-width: 767px) {
+    .kamala-fire-photo {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .kamala-fire-photo img {
+        max-width: 360px;
+        margin-inline: auto;
+    }
+}

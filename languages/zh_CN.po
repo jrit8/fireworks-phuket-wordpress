@@ -967,3 +967,12 @@ msgstr "请提供心仪日期、地点或酒店、预算和感兴趣的套餐。
 
 msgid "See proposal video →"
 msgstr "观看求婚视频 →"
+
+msgid "Kamala Beach vow renewal"
+msgstr "卡马拉海滩重温婚誓"
+
+msgid "A couple stands between two columns of flame during their vow renewal on Kamala Beach, Phuket"
+msgstr "一对伴侣在普吉岛卡马拉海滩重温婚誓，站在两道火焰之间"
+
+msgid "A live fire show on the sand during a vow renewal in Phuket."
+msgstr "一场在普吉岛海滩重温婚誓仪式上演出的现场火舞。"

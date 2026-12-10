@@ -5,6 +5,9 @@ return array(
     'language' => 'ru_RU',
     'plural-forms' => 'nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);',
     'messages' => array(
+        'Kamala Beach vow renewal' => 'Обновление свадебных клятв на пляже Камала',
+        'A couple stands between two columns of flame during their vow renewal on Kamala Beach, Phuket' => 'Пара стоит между двумя столбами пламени во время обновления свадебных клятв на пляже Камала, Пхукет',
+        'A live fire show on the sand during a vow renewal in Phuket.' => 'Огненное шоу на песке во время обновления свадебных клятв на Пхукете.',
         'Phuket Beach Proposal Packages & Fire Shows' => 'Предложение на пляже Пхукета и огненное шоу',
         'Planning a beach proposal in Phuket' => 'Как спланировать предложение на пляже Пхукета',
         'How much does a beach proposal in Phuket cost?' => 'Сколько стоит предложение на пляже Пхукета?',
