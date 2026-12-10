@@ -35,7 +35,9 @@ $proposal_options = array(
                         </ul>
                         <a class="button" href="<?php echo esc_url( $intimate_url ); ?>"><?php esc_html_e( 'Check availability →', 'fireworks-phuket' ); ?></a>
                     </div>
-                    <?php get_template_part( 'template-parts/proposal-video' ); ?>
+                    <img class="proposal-feature-image" src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/concept-fire-letters.webp' ); ?>"
+                        alt="<?php esc_attr_e( 'Concept of MARRY ME spelled in fire letters on a beach at dusk', 'fireworks-phuket' ); ?>"
+                        width="1672" height="941" loading="lazy" decoding="async">
                 </article>
             <?php else : ?>
                 <article class="proposal-card">
